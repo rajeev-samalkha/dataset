@@ -1,0 +1,13 @@
+position,category,reimbursement_cap
+Associate,Food,100.0
+Associate,Travel,200.0
+Associate,Hotel,300.0
+Associate Consultant,Food,150.0
+Associate Consultant,Travel,250.0
+Associate Consultant,Hotel,350.0
+Consultant,Food,200.0
+Consultant,Travel,300.0
+Consultant,Hotel,400.0
+Principal,Food,250.0
+Principal,Travel,350.0
+Principal,Hotel,400.0
